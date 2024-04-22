@@ -1,6 +1,6 @@
 # Đề tài
 
-[Danh sách các đề tài](https://drive.google.com/file/d/19FYb8XdTvdP66AsfqaYN3DYpYjfAAmF_/view?usp=sharing)
+<a href="https://drive.google.com/file/d/19FYb8XdTvdP66AsfqaYN3DYpYjfAAmF_/view?usp=sharing" target="_blank">Danh sách các đề tài</a>
 
 Cần chọn đề tài có ở trong link trên.  
 &rarr; Đề tài: 
